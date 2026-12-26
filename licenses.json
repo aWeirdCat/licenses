@@ -1,21 +1,12 @@
 {
-  "03063f34-b474-4d2d-8c3f-901e6dfde8d9": {
-    "type": "1_month",
-    "expiry": "2026-12-31",
-    "hwid": null,
-    "user": "Tester"
-  },
-  "42fad5ac-a1df-4300-b243-547e97ff99dc": {
+  "license_1": {
     "type": "lifetime",
     "expiry": "lifetime",
-    "hwid": null,
-    "user": "VIP Customer"
+    "hwid": "0ED0A8FD5BB94BF1"
   },
-  "42fad54c-a1df-4300-b243-547e97ff99dc": {
-    "password": "123",
+  "license_2": {
     "type": "lifetime",
     "expiry": "lifetime",
-    "hwid": "6F82E1AB3921ECA9",
-    "user": "Apek"
+    "hwid": "6F82E1AB3921ECA9"
   }
 }
