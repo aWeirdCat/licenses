@@ -8,5 +8,60 @@
     "type": "lifetime",
     "expiry": "lifetime",
     "hwid": "6F82E1AB3921ECA9"
+  },
+  "license_3": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "BDB6B66212634D0B"
+  },
+  "license_4": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_5": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_6": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_7": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_8": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_9": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_10": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_11": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_12": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
+  },
+  "license_13": {
+    "type": "lifetime",
+    "expiry": "lifetime",
+    "hwid": "null"
   }
 }
